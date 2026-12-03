@@ -1,0 +1,34 @@
+{
+  "editorial_review": {
+    "state": "approved",
+    "approval": "Eric replied 'approve' to the request for internal review of ARTICLE.md on 2026-11-24. The accompanying message expressly excluded permission to publish; this approval has internal editorial scope only.",
+    "updated_at": "2026-11-24"
+  },
+  "planning_gate": {
+    "state": "h15_waived",
+    "authority": "Eric: 'fucking skip h15.'",
+    "updated_at": "2026-11-25",
+    "note": "H15 has no reader or book-click data. No comparison is inferred. This waiver removes the planning dependency only, not the article-publication or channel-approval gates."
+  },
+  "article": {
+    "state": "approved",
+    "approval": "Eric replied 'approve' on 2026-12-03 to the explicit request to publish the teacher-unfair guide article only; Pinterest and email were expressly separate.",
+    "updated_at": "2026-12-03",
+    "url": null,
+    "reason": "Article-only release approved; deployment and live verification pending. Pinterest and email remain held."
+  },
+  "pinterest": {
+    "state": "held",
+    "approval": null,
+    "updated_at": "2026-11-24",
+    "cards": [],
+    "reason": "No Pinterest creative or publishing approval for this guide."
+  },
+  "email": {
+    "state": "held",
+    "approval": null,
+    "updated_at": "2026-11-24",
+    "provider_id": null,
+    "reason": "No email drafting or sending approval for this guide."
+  }
+}

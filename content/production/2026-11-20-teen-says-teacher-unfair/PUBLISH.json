@@ -1,0 +1,44 @@
+{
+  "schema_version": 2,
+  "status": "published",
+  "published": "2026-12-03",
+  "audience": "parent",
+  "slug": "teen-says-teacher-unfair",
+  "title": "Your Teen Says a Teacher Is Unfair: Help Them Raise It Respectfully",
+  "summary": "Compare the stated criterion with the actual marking decision, then help your teen ask one precise question. Know when a parent should lead a different school or safety route.",
+  "seo_title": "Unfair Mark? Help Your Teen Ask",
+  "seo_description": "When your teen says a teacher marked work unfairly, check the rubric against the decision and ask one precise question. Know when a parent should step in.",
+  "journey_stage": "GUIDE",
+  "supports_stages": ["SEE", "REFLECT", "RELEASE"],
+  "teen_outcomes": ["judgment", "capability", "ownership"],
+  "release_move": "The parent helps compare the stated criterion with the actual decision, then lets the teen choose an ordinary safe first question while leading access, process and safety routes when needed.",
+  "qa_score": 18,
+  "qa_status": "independent_editorial_pass_article_release_approved_2026-12-03",
+  "territory": "conflict",
+  "v4_test_territory": "Conflict / teacher decision dispute",
+  "test_angle": "LONG_TERM_CAPABILITY",
+  "core_belief_shift": {
+    "from": "If my teen says the teacher is unfair, I must decide who is right or email the teacher immediately.",
+    "to": "I can take the concern seriously, compare the stated criterion with the actual decision, and choose a precise question or the appropriate parent-led route."
+  },
+  "book_relevance": {
+    "status": "relevant",
+    "id": "war",
+    "reason": "The optional teen-facing War Playbook chapters 10, 13 and 14 concern understanding rules and making an issue-specific request; the parent guide is complete without the book and the public sample shows Chapter 1."
+  },
+  "next_step": {"kind": "none"},
+  "hero": {
+    "source": "media/teen-says-teacher-unfair.webp",
+    "alt": "A teen points to a marked school assignment while her father listens beside her at the kitchen table.",
+    "width": 1536,
+    "height": 1024,
+    "variants": [
+      {"source": "media/teen-says-teacher-unfair-480.webp", "width": 480},
+      {"source": "media/teen-says-teacher-unfair-800.webp", "width": 800}
+    ]
+  },
+  "social_image": {
+    "source": "media/teen-says-teacher-unfair-social.webp",
+    "alt": "A teen and her father compare the marking on an assignment with a rubric at home."
+  }
+}
