@@ -11,11 +11,11 @@
     "note": "H15 has no reader or book-click data. No comparison is inferred. This waiver removes the planning dependency only, not the article-publication or channel-approval gates."
   },
   "article": {
-    "state": "approved",
+    "state": "published",
     "approval": "Eric replied 'approve' on 2026-12-03 to the explicit request to publish the teacher-unfair guide article only; Pinterest and email were expressly separate.",
     "updated_at": "2026-12-03",
-    "url": null,
-    "reason": "Article-only release approved; deployment and live verification pending. Pinterest and email remain held."
+    "url": "https://oldwisdomretold.com/articles/teen-says-teacher-unfair",
+    "reason": "Article-only release commit d812fba deployed by Cloudflare Pages (check run success). Canonical live URL, hero, Parent Hub, sitemap and llms.txt returned 200 with expected content; live SEO gate passed 20/20 on 2026-12-03. Pinterest and email remain held."
   },
   "pinterest": {
     "state": "held",

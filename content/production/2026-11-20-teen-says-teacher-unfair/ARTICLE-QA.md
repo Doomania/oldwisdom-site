@@ -1,6 +1,6 @@
 # Article QA — Your Teen Says a Teacher Is Unfair
 
-**State:** ARTICLE_ONLY_RELEASE_APPROVED; PRODUCTION_VERIFICATION_PENDING. Independent initial QA: FIX, provisional v4 §15 18/20. Focused independent recheck: PASS after repairs. H15 remains no-data but Eric waived that planning gate on 2026-11-25. Eric approved article publication on 2026-12-03; Pinterest and email remain held.
+**State:** ARTICLE_ONLY_LIVE_VERIFIED. Independent initial QA: FIX, provisional v4 §15 18/20. Focused independent recheck: PASS after repairs. H15 remains no-data but Eric waived that planning gate on 2026-11-25. Eric approved article publication on 2026-12-03; Pinterest and email remain held.
 
 ## Preserved first findings and closure
 
@@ -16,4 +16,4 @@
 
 **Internal review approval (2026-11-24):** Eric replied “approve” to the internal-review request. The request explicitly excluded publication approval. Recorded in `RELEASE.json` as editorial review only; article, Pinterest and email remain held.
 
-**Article-only release staging (2026-12-03 NZDT):** Eric replied “approve” to the explicit article-publication request. GPT Image 2 full-generation hero and its 1536×1024, 800×533, 480×320 and 1200×630 WebP derivatives were visually checked for a teen comparing marked work and a rubric with her father, realistic hands, intact crop and no legible text. Scoped validation, site build, generated-output check, nine unit tests and local SEO 20/20 passed. Predeploy staged-diff QA, provider deployment and canonical live smoke remain separate gates. Pinterest and email remain held.
+**Article-only release staging (2026-12-03 NZDT):** Eric replied “approve” to the explicit article-publication request. GPT Image 2 full-generation hero and its 1536×1024, 800×533, 480×320 and 1200×630 WebP derivatives were visually checked for a teen comparing marked work and a rubric with her father, realistic hands, intact crop and no legible text. Scoped validation, site build, generated-output check, nine unit tests and local SEO 20/20 passed. Independent staged-diff QA, Cloudflare Pages deployment for `d812fba` and canonical live smoke passed; production SEO gate 20/20, hero and discovery surfaces verified on 2026-12-03. Pinterest and email remain held.
