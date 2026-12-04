@@ -15,14 +15,62 @@
     "approval": "Eric replied 'approve' on 2026-12-03 to the explicit request to publish the teacher-unfair guide article only; Pinterest and email were expressly separate.",
     "updated_at": "2026-12-03",
     "url": "https://oldwisdomretold.com/articles/teen-says-teacher-unfair",
-    "reason": "Article-only release commit d812fba deployed by Cloudflare Pages (check run success). Canonical live URL, hero, Parent Hub, sitemap and llms.txt returned 200 with expected content; live SEO gate passed 20/20 on 2026-12-03. Pinterest and email remain held."
+    "reason": "Article-only release commit d812fba deployed by Cloudflare Pages; live SEO gate passed 20/20 on 2026-12-03. Pinterest was separately approved and scheduled on 2026-12-04; email remains held."
   },
   "pinterest": {
-    "state": "held",
-    "approval": null,
-    "updated_at": "2026-11-24",
-    "cards": [],
-    "reason": "No Pinterest creative or publishing approval for this guide."
+    "state": "scheduled",
+    "approval": "Eric replied 'post' to the rebuilt five-Pin contact sheet on 2026-12-04; scope is Pinterest scheduling only, not email.",
+    "updated_at": "2026-12-04",
+    "cards": [
+      {
+        "id": "p1-hear-first",
+        "title": "Teen Says a Teacher Marked Unfairly? Ask This First",
+        "scheduled_card_url": "https://nz.pinterest.com/oldwisdomretold/scheduled-pin/4091934156661109632/",
+        "scheduled_at": "2026-12-07T07:30:00+13:00",
+        "destination_url": "https://oldwisdomretold.com/articles/teen-says-teacher-unfair?utm_source=pinterest&utm_medium=organic&utm_campaign=teen-says-teacher-unfair-20261204&utm_content=p1-hear-first",
+        "asset_sha256": "0ca427dcefae5b10a4d7335d07c7e7ee68499f7ea43b7e8dad033078d6479bdf",
+        "evidence": "oldwisdomretold-social/article_pins/2026-11-20-teen-says-teacher-unfair/queue/upload_history.csv"
+      },
+      {
+        "id": "p2-three-part-check",
+        "title": "Teen Says a Teacher Marked Unfairly? Use This Check",
+        "scheduled_card_url": "https://nz.pinterest.com/oldwisdomretold/scheduled-pin/4091935868976999360/",
+        "scheduled_at": "2026-12-09T14:00:00+13:00",
+        "destination_url": "https://oldwisdomretold.com/articles/teen-says-teacher-unfair?utm_source=pinterest&utm_medium=organic&utm_campaign=teen-says-teacher-unfair-20261204&utm_content=p2-three-part-check",
+        "asset_sha256": "539ec3ece60b3c17edbf7acd6abacb5d75e5a48493e8a31d87538d17c9a46f1b",
+        "evidence": "oldwisdomretold-social/article_pins/2026-11-20-teen-says-teacher-unfair/queue/upload_history.csv"
+      },
+      {
+        "id": "p3-precise-question",
+        "title": "What Your Teen Can Ask About an Unfair Teacher Mark",
+        "scheduled_card_url": "https://nz.pinterest.com/oldwisdomretold/scheduled-pin/4091937080762086272/",
+        "scheduled_at": "2026-12-11T08:00:00+13:00",
+        "destination_url": "https://oldwisdomretold.com/articles/teen-says-teacher-unfair?utm_source=pinterest&utm_medium=organic&utm_campaign=teen-says-teacher-unfair-20261204&utm_content=p3-precise-question",
+        "asset_sha256": "e113d9d044ea924297320f315d5fa0168b750a94925d32289f26c86376f2ba94",
+        "evidence": "oldwisdomretold-social/article_pins/2026-11-20-teen-says-teacher-unfair/queue/upload_history.csv"
+      },
+      {
+        "id": "p4-parent-route",
+        "title": "Who Should Contact School About an Unfair Mark?",
+        "scheduled_card_url": "https://nz.pinterest.com/oldwisdomretold/scheduled-pin/4091938187822564288/",
+        "scheduled_at": "2026-12-13T15:00:00+13:00",
+        "destination_url": "https://oldwisdomretold.com/articles/teen-says-teacher-unfair?utm_source=pinterest&utm_medium=organic&utm_campaign=teen-says-teacher-unfair-20261204&utm_content=p4-parent-route",
+        "asset_sha256": "5beeb4de216789cac56d2acbc71c3aafba85225d2c493c6a7eeed80dcfec37b8",
+        "evidence": "oldwisdomretold-social/article_pins/2026-11-20-teen-says-teacher-unfair/queue/upload_history.csv"
+      },
+      {
+        "id": "p5-private-ask",
+        "title": "Teen's Marking Question Unanswered? What Parents Can Ask",
+        "scheduled_card_url": "https://nz.pinterest.com/oldwisdomretold/scheduled-pin/4091939322064704576/",
+        "scheduled_at": "2026-12-15T06:30:00+13:00",
+        "destination_url": "https://oldwisdomretold.com/articles/teen-says-teacher-unfair?utm_source=pinterest&utm_medium=organic&utm_campaign=teen-says-teacher-unfair-20261204&utm_content=p5-private-ask",
+        "asset_sha256": "f167c01a5d265c1c5ff0eb9ed2f8ee6779dd6e7510647a09966827a787a95baf",
+        "evidence": "oldwisdomretold-social/article_pins/2026-11-20-teen-says-teacher-unfair/queue/upload_history.csv"
+      }
+    ],
+    "account": "oldwisdomretold",
+    "board": "Parenting Teens",
+    "proof": "Authenticated browser-owr Edge scheduler confirmed 5/5 scheduled cards with matching titles and times, and subsequent --check returned SCHEDULED_CARDS 5 / TO SCHEDULE 0. Card URLs are private scheduled-card evidence, not public Pin permalinks; history and qa/scheduling-evidence.md hold the readback."
   },
   "email": {
     "state": "held",
